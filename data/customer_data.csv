@@ -1,0 +1,16 @@
+Customer ID,Age,Gender,Annual Income,Spending Score,Region
+1,20,Male,15000,39,North
+2,22,Female,20000,81,South
+3,30,Male,30000,60,East
+4,45,Female,50000,20,West
+5,35,Male,60000,75,North
+6,28,Female,40000,50,South
+7,50,Male,75000,10,East
+8,33,Female,48000,90,West
+9,25,Male,28000,70,North
+10,40,Female,55000,30,South
+11,32,Male,65000,45,East
+12,29,Female,38000,88,West
+13,48,Male,70000,25,North
+14,23,Female,25000,78,South
+15,38,Male,52000,55,East 
